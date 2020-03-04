@@ -1,4 +1,3 @@
-```
 {
 	"user": {
 		 "id": "id01",
@@ -26,7 +25,7 @@
 				"#": 2,
 				"question": "What is your 2 times 2?",
 				"question_type": "shortanswer",
-				"selections": null,
+				"selections": [null],
 				"answer": "4"
 			}
 		],
@@ -70,7 +69,7 @@
 				"#": 3,
 				"question": "What is my name?",
 				"question_type": "shortanswer",
-				"selections": null,
+				"selections": [null],
 				"answer": "aa"
 			}
 		],
